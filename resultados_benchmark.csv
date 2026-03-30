@@ -1,0 +1,8 @@
+tipo,workers,tiempo_seg,iteraciones,throughput_mupds,speedup,eficiencia
+serial,1,3.336260,,299.75,1.0,1.0
+pthreads,1,3.349720,,298.57,0.996,0.996
+pthreads,2,1.732470,,577.39,1.926,0.963
+pthreads,4,0.903671,,1107.85,3.692,0.923
+pthreads,8,0.609643,,1641.57,5.472,0.684
+pthreads,16,0.500979,,2002.78,6.659,0.416
+fork,1,4.167950,,245.67,0.800,0.800
